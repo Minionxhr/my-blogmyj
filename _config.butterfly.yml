@@ -1,0 +1,45 @@
+# Butterfly 主题配置（与课程任务 1.3 任务 3 对应）
+# 更多配置项可参考 Butterfly 官方文档
+
+# 站点图标与头像（将图片放到 source/images/ 后填写路径，例如 /my-blogmyj/images/avatar.png）
+favicon:
+avatar:
+
+# 导航菜单
+menu:
+  首页: / || fa fa-home
+  归档: /archives/ || fa fa-archive
+  分类: /categories/ || fa fa-folder-open
+  标签: /tags/ || fa fa-tags
+
+# 首页配置
+index:
+  enable: true
+  default_layout: grid
+  cover:
+    type: img
+    # 将你的背景图放到 source/images/cover.jpg，再填写 /my-blogmyj/images/cover.jpg
+    # 留空则使用主题默认背景
+    bgurl: ''
+  featured: false
+
+# 页脚
+footer:
+  owner: Minionxhr
+  copyright: true
+  powered: true
+
+# 文章设置
+post:
+  meta:
+    author: true
+    date: true
+    updated: false
+    category: true
+    tag: true
+  copyright: false
+
+# 代码高亮
+highlight:
+  enable: true
+  theme: atom-one-dark
