@@ -1,0 +1,78 @@
+# Hexo 站点配置文件
+# 课程要求：项目创建在 D 盘，文件夹以本人姓名全拼小写命名（D:\minionxhr）
+# GitHub 仓库：Minionxhr/my-blogmyj
+# 正式博客地址（GitHub Pages 项目站点）：https://minionxhr.github.io/my-blogmyj/
+
+# Site
+title: Minionxhr 的劳动纪实主页
+subtitle: 劳动 · 工具 · 技术
+description: 《劳动教育》课程个人劳动纪实博客，记录观影思考、Python 数据清洗实践与劳动价值体悟
+keywords: 劳动教育, 大数据, Python, 数据清洗, 自动化边界, Hexo
+author: Minionxhr
+language: zh-CN
+timezone: Asia/Shanghai
+
+# URL
+url: https://minionxhr.github.io/my-blogmyj/
+root: /my-blogmyj/
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: true
+  trailing_html: true
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# Writing
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: true
+relative_link: false
+future: true
+highlight:
+  enable: true
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+
+# Category & Tag
+default_category: uncategorized
+category_map:
+tag_map:
+
+# Date / Time format
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+updated_option: 'mtime'
+
+# Pagination
+per_page: 10
+pagination_dir: page
+
+# Extensions
+theme: butterfly
+
+# Deployment（GitHub Pages 项目站点：仓库 my-blogmyj）
+# 默认推送到 gh-pages 分支，GitHub 会自动从该分支发布到 https://minionxhr.github.io/my-blogmyj/
+# 若已在仓库 Settings > Pages 中设置为 main 分支根目录，请把 branch 改为 main
+deploy:
+  type: git
+  repo: git@github.com:Minionxhr/my-blogmyj.git
+  branch: gh-pages
