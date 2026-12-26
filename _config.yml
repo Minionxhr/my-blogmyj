@@ -1,14 +1,14 @@
 # Hexo 站点配置文件
-# 课程要求：项目创建在 D 盘，文件夹以本人姓名全拼小写命名（D:\minionxhr）
+# 课程要求：项目创建在 D 盘，文件夹以本人姓名全拼小写命名（D:\mouyajun）
 # GitHub 仓库：Minionxhr/my-blogmyj
 # 正式博客地址（GitHub Pages 项目站点）：https://minionxhr.github.io/my-blogmyj/
 
 # Site
-title: Minionxhr 的劳动纪实主页
+title: mouyajun 的劳动纪实主页
 subtitle: 劳动 · 工具 · 技术
 description: 《劳动教育》课程个人劳动纪实博客，记录观影思考、Python 数据清洗实践与劳动价值体悟
 keywords: 劳动教育, 大数据, Python, 数据清洗, 自动化边界, Hexo
-author: Minionxhr
+author: mouyajun
 language: zh-CN
 timezone: Asia/Shanghai
 
